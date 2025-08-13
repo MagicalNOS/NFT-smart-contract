@@ -24,6 +24,12 @@ This project contains smart contracts for NFT implementations built with Foundry
 - Deployment scripts for multiple networks
 - Interaction scripts for minting and managing NFTs
 
+## Example in Fuji Testnet
+
+- [BasicNFT](https://testnet.snowtrace.io/address/0xc5edbf7d396c18f05fcdd643623fe3ef966bdb21)
+
+- [MoodNFT](https://testnet.snowtrace.io/address/0xcb084df6e043721aaba75738ff246d1b9e3afaef)
+
 ## Prerequisites
 
 - [Foundry](https://book.getfoundry.sh/getting-started/installation)
